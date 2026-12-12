@@ -24,7 +24,7 @@
         <dependency>
             <groupId>org.eclipse.platform</groupId>
             <artifactId>org.eclipse.text</artifactId>
-            <version>3.14.800</version>
+            <version>3.14.900</version>
         </dependency>
         <!-- Eclipse Equinox Common: IStatus, IProgressMonitor, etc. -->
         <dependency>
